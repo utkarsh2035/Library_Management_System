@@ -74,7 +74,7 @@ a {
 .hero {
   min-height: 560px;
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.6fr);
+  grid-template-columns: minmax(0, 760px);
   align-items: center;
   gap: 28px;
   padding: 52px;

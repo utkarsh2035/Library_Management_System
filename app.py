@@ -409,15 +409,9 @@ class App(BaseHTTPRequestHandler):
         body = """
         <section class="hero">
           <div>
-            <p class="eyebrow">Python + SQLite full-stack project</p>
             <h1>Library Management System</h1>
             <p>Use the workbook accounts to enter the system. Admin gets maintenance, reports, and transactions. User gets reports and transactions.</p>
             <div class="actions"><a class="btn primary" href="/admin/login">Admin Login</a><a class="btn" href="/user/login">User Login</a></div>
-          </div>
-          <div class="login-card">
-            <h2>Workbook Credentials</h2>
-            <p><strong>Admin:</strong> adm / adm</p>
-            <p><strong>User:</strong> user / user</p>
           </div>
         </section>
         """
