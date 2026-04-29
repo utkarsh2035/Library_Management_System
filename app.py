@@ -743,7 +743,7 @@ class App(BaseHTTPRequestHandler):
         if not require_login(self, admin=True):
             return
         body = """
-        <section class="page-head"><h1>Housekeeping</h1><p>Admin-only maintenance module required by the workbook.</p></section>
+        <section class="page-head">Admin<p>Admin-only maintenance module required by the workbook.</p></section>
         <section class="quick-grid">
           <a class="module" href="/membership/add"><strong>Add Membership</strong><span>All fields mandatory, default six months.</span></a>
           <a class="module" href="/membership/update"><strong>Update Membership</strong><span>Extend or cancel a membership.</span></a>
